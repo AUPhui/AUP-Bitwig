@@ -1,0 +1,54 @@
+C	EqN
+C	FAu
+C	ICh
+C	IkS
+C	XuI
+C	aBF
+C	aCp
+C	bjq
+C	com/bitwig/base/async/lBQ
+C	com/bitwig/base/io/z2y
+C	com/bitwig/flt/app/CHR
+C	com/bitwig/flt/document/core/iface/RYd
+C	com/bitwig/flt/document/core/iface/clipboard/device/DeviceChainInsertionPoint
+C	com/bitwig/flt/library/metadata/master/BZG
+C	com/bitwig/flt/library/metadata/master/g2L
+C	com/bitwig/flt/library/metadata/master/tfK
+C	com/bitwig/flt/library/metadata/reader/BZG
+C	com/bitwig/flt/library/metadata/reader/oRV
+C	com/bitwig/flt/library/metadata/reader/z2y
+C	com/bitwig/ramona/core/OLR
+C	iCC
+C	iFO
+C	iKU
+C	jsd
+C	pHE
+C	qIC
+F	XuI	cfM	LXuI;	XuI
+F	pHE	MRY	LpHE;	pHE
+M	EqN	cfM	()Ljsd;	-
+M	FAu	NC	()Ljava/util/List;	-
+M	IkS	<init>	(Lcom/bitwig/base/io/z2y;)V	IkS
+M	IkS	<init>	(Ljava/io/File;)V	IkS
+M	XuI	cfM	(LpHE;Z)LXuI;	XuI
+M	aBF	Z1C	()Lbjq;	aBF
+M	aCp	iAj	()LaBF;	aCp
+M	bjq	IwV	()LiCC;	bjq
+M	com/bitwig/flt/app/CHR	Grk	()Lcom/bitwig/flt/app/CHR;	com/bitwig/flt/app/CHR
+M	com/bitwig/flt/app/CHR	cfM	(Ljava/util/UUID;)Ljava/io/File;	com/bitwig/flt/app/CHR
+M	com/bitwig/flt/document/core/iface/RYd	Ucl	()LFAu;	com/bitwig/flt/document/core/iface/RYd
+M	com/bitwig/flt/document/core/iface/RYd	tp2	()LiKU;	com/bitwig/flt/document/core/iface/RYd
+M	com/bitwig/flt/document/core/iface/clipboard/device/DeviceChainInsertionPoint	<init>	(LFAu;IZZLICh;)V	com/bitwig/flt/document/core/iface/clipboard/device/DeviceChainInsertionPoint
+M	com/bitwig/flt/document/core/iface/clipboard/device/DeviceChainInsertionPoint	cfM	(LqIC;LXuI;Lcom/bitwig/base/async/lBQ;)Z	uGG
+M	com/bitwig/flt/library/metadata/master/BZG	tp2	()Ljava/util/List;	com/bitwig/flt/library/metadata/master/DlD
+M	com/bitwig/flt/library/metadata/master/g2L	ii_	()Lcom/bitwig/base/io/z2y;	com/bitwig/flt/library/metadata/master/cXR
+M	com/bitwig/flt/library/metadata/master/tfK	Ucl	()Ljava/lang/String;	com/bitwig/flt/library/metadata/master/bev
+M	com/bitwig/flt/library/metadata/master/tfK	ii_	()Lcom/bitwig/base/io/z2y;	com/bitwig/flt/library/metadata/master/cXR
+M	com/bitwig/flt/library/metadata/reader/BZG	Hnt	()Lcom/bitwig/flt/library/metadata/reader/oRV;	com/bitwig/flt/library/metadata/reader/BZG
+M	com/bitwig/flt/library/metadata/reader/BZG	MRY	()Lcom/bitwig/flt/library/metadata/reader/z2y;	com/bitwig/flt/library/metadata/reader/BZG
+M	com/bitwig/flt/library/metadata/reader/oRV	MRY	()Ljava/util/List;	com/bitwig/flt/library/metadata/reader/Jkg
+M	com/bitwig/flt/library/metadata/reader/z2y	MRY	(Ljava/lang/String;)Ljava/util/List;	com/bitwig/flt/library/metadata/reader/z2y
+M	iCC	LaE	()Lcom/bitwig/ramona/core/OLR;	-
+M	iFO	wGc	()LEqN;	-
+M	iKU	fFM	()LiFO;	-
+M	jsd	xL	()LFAu;	jsd
