@@ -1,0 +1,73 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "keep-plugin-interfaces",
+    "name": "Window: Keep Plug-in Interfaces Visible When Inactive (macOS)",
+    "area": "Window",
+    "version": "1.0.2",
+    "author": "AUP",
+    "description": "macOS only. With the switch on, a plug-in's interface stays open when you click another app. Off, Bitwig hides it as it always did. The kept interface stays above other apps while Bitwig is inactive.",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.7",
+    "platform": "macos",
+    "architecture": "universal"
+  },
+  "requires": [
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "settings",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ],
+  "helper": {
+    "jar": "helper.jar",
+    "class": "com.aup.kpw.Hooks"
+  },
+  "targets": {
+    "geh.bex": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/app/gEH",
+      "name": "BEX",
+      "descriptor": "()V"
+    },
+    "bmt.sql": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/document/core/iface/bMt",
+      "name": "SQL",
+      "descriptor": "()V"
+    }
+  },
+  "hooks": [
+    {
+      "id": "keep-windows",
+      "target": "geh.bex",
+      "transform": "REPLACE_INVOKE",
+      "match": {
+        "opcode": "INVOKEINTERFACE",
+        "target": "bmt.sql",
+        "occurrence": 1
+      },
+      "bridge": {
+        "method": "keepWindows",
+        "descriptor": "(Lcom/bitwig/flt/document/core/iface/bMt;)V",
+        "args": []
+      }
+    }
+  ],
+  "resources": {
+    "readme": {
+      "kind": "file",
+      "path": "README.md",
+      "media_type": "text/markdown"
+    }
+  }
+}

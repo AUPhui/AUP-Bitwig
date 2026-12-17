@@ -22,6 +22,14 @@ A shortcut for every Bitwig effect and instrument. No action has a key of its ow
 
 Requires Bitwig Studio 6.1.4 and [Framework: Actions and Menus](https://github.com/shaboogen-dev/Patchbay) (`action-menu-composition-framework`) 0.7.0-dev.1 or later, which comes with Patchbay.
 
+### [Window: Keep Plug-in Interfaces Visible When Inactive (macOS)](mods/keep-plugin-interfaces)
+
+Keeps a plug-in’s interface open when Bitwig becomes inactive, with a switch in **Settings → Mods**. macOS only.
+
+**Download:** [keep-plugin-interfaces-1.0.2.zip](https://github.com/AUPhui/AUP-Bitwig/releases/download/keep-plugin-interfaces-1.0.2/keep-plugin-interfaces-1.0.2.zip)
+
+Requires Bitwig Studio 6.1.7 and `preferences-composition-framework` 1.0.0 or later.
+
 ## Install
 
 1. Install [Patchbay Launcher](https://github.com/arius77R/patchbay-launcher) and start Bitwig Studio once through it, so Patchbay (BML) is installed.
@@ -32,7 +40,7 @@ The repository carries the GitHub topic `patchbay-mod`, which the Launcher uses 
 
 ## Updates
 
-Every version is a GitHub release asset named `<mod-id>-<version>.zip`, and the matching `mod.json` sits at `<mod-id>/mod.json` on `main` ([`insert-device-via-shortcut/mod.json`](insert-device-via-shortcut/mod.json), [`export-filename-patterns/mod.json`](export-filename-patterns/mod.json)), as [Patchbay Launcher's publishing rules](https://github.com/arius77R/patchbay-launcher/blob/main/docs/PUBLISHING.md) require. When a new version is published, the Launcher offers the update on its next check, so updates arrive without reinstalling anything by hand.
+Every version is a GitHub release asset named `<mod-id>-<version>.zip`, and the matching `mod.json` sits at `<mod-id>/mod.json` on `main` ([`insert-device-via-shortcut/mod.json`](insert-device-via-shortcut/mod.json), [`export-filename-patterns/mod.json`](export-filename-patterns/mod.json), [`keep-plugin-interfaces/mod.json`](keep-plugin-interfaces/mod.json)), as [Patchbay Launcher's publishing rules](https://github.com/arius77R/patchbay-launcher/blob/main/docs/PUBLISHING.md) require. When a new version is published, the Launcher offers the update on its next check, so updates arrive without reinstalling anything by hand.
 
 ## License
 
